@@ -1,0 +1,5 @@
+Welcome to the bitcoincashj wiki!
+
+Online Services
+
+https://www.smartbit.com.au/txs/decodetx
