@@ -1,3 +1,7 @@
+bip47.4
+- Add bip47.Wallet#unsafeRemoveTxHash and tests to remove a transaction from the wallet
+- Fix isValidAddress tests
+
 bip47.3
 - Add comments to bip47 classes
 - Remove start(boolean startBlockChain) from bip47.Wallet. 
