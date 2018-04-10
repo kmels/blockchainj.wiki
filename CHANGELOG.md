@@ -1,3 +1,6 @@
+bip47.5
+- Avoid npe if user attempts to delete an old Bip47 channel in bip47.Wallet#unsafeRemoveTxHash 
+
 bip47.4
 - Add bip47.Wallet#unsafeRemoveTxHash and tests to remove a transaction from the wallet
 - Fix isValidAddress tests
