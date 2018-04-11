@@ -1,3 +1,12 @@
+0.14.7
+
+bip47.1
+- Support version 2 transactions 
+- Set maximum # of inputs and # of outputs to 20 in each Transaction.
+- Deprecate Orchid
+
+0.14.5
+
 bip47.5
 - Avoid npe if user attempts to delete an old Bip47 channel in bip47.Wallet#unsafeRemoveTxHash 
 
