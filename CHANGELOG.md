@@ -7,6 +7,9 @@ bip47.1
 
 0.14.5
 
+bip47.6
+- Fix notification transaction fees (BCH: 1 satoshi / byte, BTC: 100 satoshis / byte)
+
 bip47.5
 - Avoid npe if user attempts to delete an old Bip47 channel in bip47.Wallet#unsafeRemoveTxHash 
 
