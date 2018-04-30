@@ -2,7 +2,8 @@
 
 bip47.3
  - Save wallet to file in BIP47AppKit#unsafeRemoveTxHash
- - Bifurcate AbstractBitcoinNetParams into AbstractBitcoinCoreParams and AbstractBitcoinCashParams to fix tBCH peer disconnections.
+ - Bifurcate (clone) AbstractBitcoinNetParams into AbstractBitcoinCoreParams and AbstractBitcoinCashParams to fix peer disconnections.
+ - Add BIP47AppKit#getPeerGroup.
 
 bip47.2
  - Support packagecloud deploy 
