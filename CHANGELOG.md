@@ -1,5 +1,13 @@
 0.14.7
 
+bip47.3
+ - Save wallet to file in BIP47AppKit#unsafeRemoveTxHash
+ - Bifurcate AbstractBitcoinNetParams into AbstractBitcoinCoreParams and AbstractBitcoinCashParams to fix tBCH peer disconnections.
+
+bip47.2
+ - Support packagecloud deploy 
+ - Refactor BIP47. Rename bip47.Wallet to BIP47AppKit
+
 bip47.1
 - Support version 2 transactions 
 - Set maximum # of inputs and # of outputs to 20 in each Transaction.
