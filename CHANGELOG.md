@@ -1,5 +1,8 @@
 0.14.7
 
+bip47.5
+ - Update consensus rules from bitcoinj-cash
+
 bip47.3
  - Save wallet to file in BIP47AppKit#unsafeRemoveTxHash
  - Bifurcate (clone) AbstractBitcoinNetParams into AbstractBitcoinCoreParams and AbstractBitcoinCashParams to fix peer disconnections.
